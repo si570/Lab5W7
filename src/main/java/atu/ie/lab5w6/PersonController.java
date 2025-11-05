@@ -17,6 +17,8 @@ public class PersonController {
     public Person create(@Valid @RequestBody Person person) {
         return service.create(person);
     }
+
+    public Person update(@Valid@RequestBody Person person) {return service.update(person);}
     /*
     @GetMapping
     public List<Person> all() { return service.findAll(); }

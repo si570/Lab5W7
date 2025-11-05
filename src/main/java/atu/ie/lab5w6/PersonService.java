@@ -13,6 +13,10 @@ public class PersonService {
     public Person create(Person p) {
         return repo.save(p);
     }
+
+    public Person update(Person p) {
+        return repo.save(p);
+    }
     /*
     public List<Person> findAll() {
         return repo.findAll();
